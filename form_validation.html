@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form_validation.css">
+</head>
+<body>
+    <div>Name</div>
+    <input type="text" placeholder="Enter name" id="name"></input>
+    <div id="nameAlert" style="color: red"> Please Enter a name</div>
+
+    <div>Mobile</div>
+    <input type="number" placeholder="enter a mobile number" id="mobileNumber"></input>
+    <div id="mobileNumberAlert" style="color:red">Enter a mobile number<br>Mobile number should be 10 number </div>
+
+    <div> Email Id</div>
+    <input type="email" placeholder="Enter a mail id" id="email">
+    <div id="mailAlert" style="color:red">enter a valid mail id</div>
+
+    <div>Gender</div>
+    <div id="gender">
+    <input type="radio" name="gender" value="male" id="male"> Male
+    <input type="radio" name="gender" value="female" id="female"> Female
+    </div>
+    <div id="genderAlert" style="color: red"> Select a gender</div>
+
+    <div> Degree</div>
+    <select id="degree">
+        <option value="">--select Degree---</option>
+        <option value="B.E" id="b.e">B.E</option>
+        <option value="B.tech" id="b.tech">B.Tech</option>
+    </select>
+    <div id="degreeAlert" style="color: red">select your Degree</div>
+
+    <div>Department</div>
+    <select id="dept">
+        <option value="">--select Department---</option>
+        <option value="ECE" id="ECE">ECE</option>
+        <option value="CSE" id="CSE">CSE</option>
+        <option value="EEE" id="EEE">EEE</option>
+    </select>
+    <div id="deptAlert" style="color: red">select your Department</div>
+
+    <div>Skills</div>
+    <input type="checkbox" id="python" value="python">python
+    <input type="checkbox" id="HTML" value="HTML">HTML
+    <input type="checkbox" id="CSS" value="CSS">CSS
+    <input type="checkbox" id="JS" value="JS">JS  <br>
+    <input type="checkbox" id="MySQL" value="MySQL">MySQL
+    <input type="checkbox" id="Java" value="Java">Java
+    <input type="checkbox" id="React" value="React">React
+    <input type="checkbox" id="MongoDB" value="MongoDB">MongoDB <br>
+    <div id="skillAlert" style="color: red">Please select at least one skill.</div>
+
+    <button id="submitButton"  >Submit </button>
+
+    <script src="form_validation.js"></script>
+</body>
+</html>

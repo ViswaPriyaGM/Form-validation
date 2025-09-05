@@ -1,0 +1,21 @@
+#nameAlert {
+    visibility: hidden;
+}
+#mobileNumberAlert{
+    visibility: hidden;
+}
+#mailAlert{
+    visibility: hidden;
+}
+#genderAlert{
+    visibility: hidden;
+}
+#degreeAlert{
+    visibility: hidden;
+}
+#deptAlert{
+    visibility: hidden;
+}
+#skillAlert{
+    visibility: hidden;
+}
