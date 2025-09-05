@@ -1,19 +1,19 @@
-This project features:
+# 🧾 Form Validation using HTML, CSS & JavaScript
 
-1) A simple HTML form with multiple input types (text, number, radio, select, and checkbox).
+This is a simple web form that demonstrates client-side form validation using **HTML**, **CSS**, and ** JavaScript**. The form collects user data such as name, mobile number, email, gender, degree, department, and skills.
 
-2) CSS styling to hide alert messages by default.
+It validates all fields and shows user-friendly error messages if inputs are invalid or missing. Once all fields are valid, the form prints the collected data as a formatted table in the browser console.
 
-3) JavaScript-based client-side validation:
+---
 
-  Checks for empty fields.
 
-  Validates mobile number length.
+## 🎯 Features
 
-  Validates basic email format.
-
-  Ensures at least one skill is selected.
-
-  Shows alert messages when validation fails.
-
-  Displays submitted data in the browser console in a structured format.
+- ✅ Required field validation
+- ✅ Mobile number must be 10 digits
+- ✅ Email must contain `@` and `.`
+- ✅ Gender selection (radio buttons)
+- ✅ Dropdown selection for Degree and Department
+- ✅ At least one skill must be selected (checkboxes)
+- ✅ Shows error messages for invalid fields
+- ✅ Console output on successful submission
